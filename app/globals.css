@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background: #020202;
+  color: #ffffff;
+  font-family: "Courier New", Consolas, monospace;
+}
+
+.terminal-glow {
+  text-shadow: 0 0 8px rgba(255, 173, 0, 0.75);
+}
+
+.terminal-card {
+  background: #080808;
+  border: 1px solid #1f1f1f;
+  box-shadow: 0 0 20px rgba(255, 173, 0, 0.08);
+}
+
+.terminal-label {
+  color: #8b8b8b;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 12px;
+}
+
+.terminal-orange {
+  color: #ffad00;
+}
+
+.terminal-button {
+  background: #ffad00;
+  color: #000;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.terminal-button:hover {
+  background: #ffad00;
+}
+.terminal-glow {
+  text-shadow: 0 0 8px rgba(255, 173, 0, 0.7);
+}
+
+.terminal-card {
+  background: #080808;
+  border: 1px solid #1f1f1f;
+  box-shadow: 0 0 20px rgba(255, 173, 0, 0.05);
+}
+
+.terminal-orange {
+  color: #ffad00;
+}
+
+.terminal-label {
+  color: #8b8b8b;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+:root {
+  --terminal-bg: #020202;
+  --terminal-card: #080808;
+  --terminal-border: #1f1f1f;
+  --terminal-orange: #ffad00;
+  --terminal-muted: #8b8b8b;
+  --terminal-green: #22c55e;
+  --terminal-red: #ef4444;
+}
+
+body {
+  background: var(--terminal-bg);
+  color: #ffffff;
+  font-family: "Courier New", Consolas, monospace;
+}
+
+.terminal-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(255, 173, 0, 0.08), transparent 30%),
+    #020202;
+  color: white;
+  font-family: "Courier New", Consolas, monospace;
+}
+
+.terminal-card {
+  background: rgba(8, 8, 8, 0.96);
+  border: 1px solid var(--terminal-border);
+  box-shadow: 0 0 24px rgba(255, 173, 0, 0.06);
+}
+
+.terminal-title {
+  color: var(--terminal-orange);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 10px rgba(255, 173, 0, 0.75);
+}
+
+.terminal-label {
+  color: var(--terminal-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 11px;
+}
+
+.terminal-value {
+  color: white;
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.terminal-button {
+  background: var(--terminal-orange);
+  color: #000;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-radius: 12px;
+  transition: 0.2s ease;
+}
+
+.terminal-button:hover {
+  filter: brightness(1.15);
+  box-shadow: 0 0 18px rgba(255, 173, 0, 0.35);
+}
+body {
+  background:
+    radial-gradient(circle at top left, rgba(255, 173, 0, 0.08), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(0, 255, 140, 0.06), transparent 25%),
+    #000000;
+}
+
+::selection {
+  background: #ffad00;
+  color: #000;
+}
+
+.terminal-glow {
+  box-shadow:
+    0 0 20px rgba(255, 173, 0, 0.08),
+    0 0 40px rgba(255, 173, 0, 0.04);
+}
+
+.grid-noise {
+  position: relative;
+}
+
+.grid-noise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 30px 30px;
+  pointer-events: none;
+}
